@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "ADArkMode",
+  "version": "1.0.1",
+  "description": "A near-black Chrome theme with a raspberry-pink active tab.",
+  "icons": {
+    "128": "icons/icon-128.png"
+  },
+  "theme": {
+    "colors": {
+      "background_tab": [0, 0, 0],
+      "background_tab_inactive": [0, 0, 0],
+      "bookmark_text": [245, 245, 247],
+      "button_background": [21, 22, 23],
+      "frame": [0, 0, 0],
+      "frame_inactive": [0, 0, 0],
+      "ntp_background": [0, 0, 0],
+      "ntp_link": [255, 79, 135],
+      "ntp_text": [245, 245, 247],
+      "omnibox_background": [33, 33, 36],
+      "omnibox_text": [245, 245, 247],
+      "tab_background_text": [199, 199, 204],
+      "tab_background_text_inactive": [160, 160, 166],
+      "tab_text": [255, 79, 135],
+      "toolbar": [21, 22, 23],
+      "toolbar_button_icon": [245, 245, 247],
+      "toolbar_text": [245, 245, 247]
+    }
+  }
+}

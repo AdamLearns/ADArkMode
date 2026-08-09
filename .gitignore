@@ -1,0 +1,7 @@
+.DS_Store
+dist/
+*.crx
+*.pem
+*.zip
+store-assets/tmp/
+Cached Theme.pak
